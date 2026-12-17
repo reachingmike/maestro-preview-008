@@ -1,0 +1,1 @@
+if('serviceWorker' in navigator) {window.addEventListener('load', () => {navigator.serviceWorker.register('/maestro-preview-008/sw.js', { scope: '/maestro-preview-008/' })})}
